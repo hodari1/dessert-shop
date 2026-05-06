@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hodari shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="layout">
+
+    <!-- LEFT: Product Grid -->
+    <section class="products-section">
+      <h1 class="page-title">HoDaRi Shop</h1>
+      <div class="products-grid" id="products-grid">
+        <!-- Products will be added here by TypeScript -->
+      </div>
+    </section>
+
+    <!-- RIGHT: Cart -->
+    <aside class="cart-sidebar">
+      <h2 class="cart-title">Your Cart (<span id="cart-count">0</span>)</h2>
+
+      <!-- Shown when cart is empty -->
+      <div class="cart-empty" id="cart-empty">
+        <p>Your added items will appear here</p>
+      </div>
+
+      <!-- Shown when cart has items -->
+      <ul class="cart-items" id="cart-items"></ul>
+
+      <!-- Cart total + confirm button -->
+      <div class="cart-footer" id="cart-footer">
+        <div class="cart-total">
+          <span>Order Total</span>
+          <strong id="cart-total-price">$0.00</strong>
+        </div>
+        <button class="btn-confirm" id="btn-confirm">Confirm Order</button>
+      </div>
+
+    </aside>
+  </main>
+
+  <!-- Order Confirmation Modal (hidden at first) -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <div class="modal-icon">✔</div>
+      <h2>Order Confirmed</h2>
+      <p>We hope you enjoy your food!</p>
+      <ul id="modal-items"></ul>
+      <div class="modal-total">
+        <span>Order Total</span>
+        <strong id="modal-total-price">$0.00</strong>
+      </div>
+      <button class="btn-new-order" id="btn-new-order">Start New Order</button>
+    </div>
+  </div>
+
+  <!-- Load our compiled JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>

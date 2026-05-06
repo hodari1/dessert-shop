@@ -3,8 +3,6 @@
 //  PART 1: TYPES
 //  We define the "shape" of our data before using it
 // ============================================================
-// ============================================================
-//  PART 2: DATA
 //  Our list of 9 dessert products
 // ============================================================
 const products = [
@@ -13,67 +11,65 @@ const products = [
         category: "Waffle",
         name: "Waffle with Berries",
         price: 6.50,
-        image: "https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=400&q=80"
+        image: "image/friday.jpg"
     },
     {
         id: 2,
         category: "Crème Brûlée",
         name: "Vanilla Bean Crème Brûlée",
         price: 7.00,
-        image: "https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=400&q=80"
+        image: "image/one.jpg"
     },
     {
         id: 3,
         category: "Macaron",
         name: "Macaron Mix of Five",
         price: 8.00,
-        image: "https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=400&q=80"
+        image: "image/seven.jpg"
     },
     {
         id: 4,
         category: "Tiramisu",
         name: "Classic Tiramisu",
         price: 5.50,
-        image: "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&q=80"
+        image: "image/six.jpg"
     },
     {
         id: 5,
         category: "Baklava",
         name: "Pistachio Baklava",
         price: 4.00,
-        image: "https://images.unsplash.com/photo-1519676867240-f03562e64548?w=400&q=80"
+        image: "image/three.jpg"
     },
     {
         id: 6,
         category: "Pie",
         name: "Lemon Meringue Pie",
         price: 5.00,
-        image: "https://images.unsplash.com/photo-1518398046578-8cca57782e17?w=400&q=80"
+        image: "image/thursday.jpg"
     },
     {
         id: 7,
         category: "Cake",
         name: "Red Velvet Cake",
         price: 4.50,
-        image: "https://images.unsplash.com/photo-1586985289071-9e6e03f36e00?w=400&q=80"
+        image: "image/two.jpg"
     },
     {
         id: 8,
         category: "Brownie",
         name: "Salted Caramel Brownie",
         price: 4.50,
-        image: "https://images.unsplash.com/photo-1548907040-4baa42d10919?w=400&q=80"
+        image: "image/seven (2).jpg"
     },
     {
         id: 9,
         category: "Panna Cotta",
         name: "Vanilla Panna Cotta",
         price: 6.50,
-        image: "image/cake.jpg"
+        image: "image/eight.jpg"
     }
 ];
-// ============================================================
-//  PART 3: CART STATE
 //  A Map stores our cart. Key = product id, Value = CartItem
 // ============================================================
 const cart = new Map();
